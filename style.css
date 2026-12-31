@@ -650,9 +650,10 @@ ul {
 }
 
 .capability-grid p {
-    max-width: 18ch;
+    max-width: 34ch;
     color: var(--color-ash);
-    font-size: var(--text-heading-xs);
+    font-size: var(--text-body);
+    line-height: 1.6;
 }
 
 .marquee {
