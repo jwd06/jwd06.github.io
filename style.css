@@ -631,7 +631,7 @@ ul {
 
 .capability-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1px;
     margin-top: clamp(64px, 8vw, 110px);
     border: var(--line);

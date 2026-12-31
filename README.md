@@ -10,7 +10,7 @@ https://jwd06.github.io/
 ---
 
 ## About Me
-I am a university student at Toronto Metropolitan University with a strong interest in cybersecurity. I enjoy building projects that combine programming fundamentals with security concepts, and I am actively working toward becoming a cybersecurity engineer.
+I am a university student at Toronto Metropolitan University with interests in data science, machine learning, and cybersecurity. I enjoy building projects that analyze data, train models, and apply security concepts.
 
 ---
 
